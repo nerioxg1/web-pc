@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تک‌شاپ | دنیای سخت‌افزار حرفه‌ای</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#8b5cf6',
+                        dark: '#0f172a',
+                        darker: '#020617',
+                        accent: '#06b6d4'
+                    },
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Vazirmatn', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(to right, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px -10px rgba(59, 130, 246, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-darker text-gray-200 overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-dark/90 backdrop-blur-md border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black tracking-wider flex items-center gap-2">
+                <i class="fa-solid fa-microchip text-primary"></i>
+                <span class="gradient-text">تک‌شاپ</span>
+            </a>
+
+            <div class="hidden md:flex gap-8 font-medium text-gray-400">
+                <a href="#" class="hover:text-primary transition">خانه</a>
+                <a href="#products" class="hover:text-primary transition">محصولات</a>
+                <a href="#" class="hover:text-primary transition">کارت گرافیک</a>
+                <a href="#" class="hover:text-primary transition">پردازنده</a>
+                <a href="#" class="hover:text-primary transition">تماس با ما</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button class="relative hover:text-primary transition group">
+                    <i class="fa-solid fa-cart-shopping text-xl"></i>
+                    <span id="cart-count" class="absolute -top-2 -right-2 bg-red-500 text-white text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                </button>
+                <button class="md:hidden text-2xl"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-20 bg-[url('https://images.unsplash.com/photo-1593640408182-31c70c8268f5?q=80&w=2000')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-darker to-transparent"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h1 class="text-5xl lg:text-7xl font-black mb-6 leading-tight">
+                قدرت بی‌پایان <br> با <span class="gradient-text">سخت‌افزار حرفه‌ای</span>
+            </h1>
+            <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
+                جدیدترین کارت‌های گرافیک، پردازنده‌ها و تجهیزات گیمینگ را با بهترین قیمت و گارانتی اصلی از تک‌شاپ بخواهید.
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="#products" class="bg-primary hover:bg-blue-600 text-white px-8 py-3 rounded-full font-bold transition shadow-lg shadow-blue-500/30">
+                    مشاهده محصولات
+                </a>
+                <a href="#" class="border border-gray-600 hover:border-gray-400 text-gray-300 px-8 py-3 rounded-full font-bold transition">
+                    مشاوره خرید
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-10 bg-dark">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-gray-800/50 p-6 rounded-2xl text-center hover:bg-gray-800 transition cursor-pointer border border-gray-700">
+                    <i class="fa-solid fa-memory text-3xl text-secondary mb-3"></i>
+                    <h3 class="font-bold">کارت گرافیک</h3>
+                </div>
+                <div class="bg-gray-800/50 p-6 rounded-2xl text-center hover:bg-gray-800 transition cursor-pointer border border-gray-700">
+                    <i class="fa-solid fa-microchip text-3xl text-primary mb-3"></i>
+                    <h3 class="font-bold">پردازنده (CPU)</h3>
+                </div>
+                <div class="bg-gray-800/50 p-6 rounded-2xl text-center hover:bg-gray-800 transition cursor-pointer border border-gray-700">
+                    <i class="fa-solid fa-server text-3xl text-accent mb-3"></i>
+                    <h3 class="font-bold">مادربرد</h3>
+                </div>
+                <div class="bg-gray-800/50 p-6 rounded-2xl text-center hover:bg-gray-800 transition cursor-pointer border border-gray-700">
+                    <i class="fa-solid fa-hard-drive text-3xl text-green-400 mb-3"></i>
+                    <h3 class="font-bold">حافظه SSD</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold mb-2 border-r-4 border-primary pr-4">محصولات ویژه</h2>
+                    <p class="text-gray-400">انتخاب حرفه‌ای‌ها برای سیستم‌های قدرتمند</p>
+                </div>
+                <a href="#" class="text-primary hover:text-white transition hidden md:block">مشاهده همه <i class="fa-solid fa-arrow-left mr-1"></i></a>
+            </div>
+
+            <div id="product-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-900 border-t border-gray-800">
+        <div class="container mx-auto px-6 grid md:grid-cols-3 gap-10 text-center">
+            <div>
+                <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6 text-primary text-2xl">
+                    <i class="fa-solid fa-truck-fast"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">ارسال فوق سریع</h3>
+                <p class="text-gray-400">ارسال به سراسر کشور در کمتر از 48 ساعت با بسته‌بندی ایمن.</p>
+            </div>
+            <div>
+                <div class="w-16 h-16 bg-secondary/20 rounded-full flex items-center justify-center mx-auto mb-6 text-secondary text-2xl">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">گارانتی اصلی</h3>
+                <p class="text-gray-400">تمامی محصولات دارای گارانتی معتبر و ضمانت اصالت کالا هستند.</p>
+            </div>
+            <div>
+                <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6 text-accent text-2xl">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">پشتیبانی تخصصی</h3>
+                <p class="text-gray-400">مشاوره رایگان پیش از خرید و پشتیبانی فنی پس از فروش.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-12 border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="#" class="text-2xl font-black tracking-wider flex items-center gap-2 mb-4">
+                        <i class="fa-solid fa-microchip text-primary"></i>
+                        <span class="gradient-text">تک‌شاپ</span>
+                    </a>
+                    <p class="text-gray-500 max-w-sm leading-relaxed">
+                        تک‌شاپ مرجع تخصصی بررسی و فروش قطعات کامپیوتر، لپ‌تاپ و تجهیزات جانبی. هدف ما ارائه بهترین قیمت و بالاترین کیفیت به شماست.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">دسترسی سریع</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-primary">درباره ما</a></li>
+                        <li><a href="#" class="hover:text-primary">قوانین و مقررات</a></li>
+                        <li><a href="#" class="hover:text-primary">پیگیری سفارش</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">ارتباط با ما</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-400 hover:text-white transition"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-green-500 hover:text-white transition"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-900 pt-8 text-center text-gray-600 text-sm">
+                &copy; 1402 تمامی حقوق برای تک‌شاپ محفوظ است. طراحی شده با ❤️
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Data for products (شما می‌توانید عکس‌ها و قیمت‌ها را اینجا تغییر دهید)
+        const products = [
+            {
+                id: 1,
+                name: "کارت گرافیک RTX 4090",
+                category: "ASUS ROG Strix",
+                price: "۱۲۰,۰۰۰,۰۰۰",
+                image: "https://axis.market/wp-content/uploads/2023/08/Z.jpg",
+                badge: "موجود"
+            },
+            {
+                id: 2,
+                name: "پردازنده Core i9-13900K",
+                category: "Intel",
+                price: "۲۸,۵۰۰,۰۰۰",
+                image: "	https://axis.market/wp-content/uploads/2023/09/1-12.jpg",
+                badge: "پرفروش"
+            },
+            {
+                id: 3,
+                name: "رم 32GB Dominator",
+                category: "Corsair DDR5",
+                price: "۸,۲۰۰,۰۰۰",
+                image: "	https://pgcorsair.ir/wp-content/uploads/2023/08/DOMINATOR_RGB_PLATINUM_BLACK_DDR5_13.webp",
+                badge: "اقا قنبری "
+            },
+            {
+                id: 4,
+                name: "مانیتور Odyssey G9",
+                category: "Samsung Gaming",
+                price: "۵۵,۰۰۰,۰۰۰",
+                image: "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc4/SamsungOdysseyG9G93SCmonitor.jpg",
+                badge: "تخفیف ویژه"
+            },
+             {
+                id: 5,
+                name: "مادربرد Z790 HERO",
+                category: "ASUS",
+                price: "۳۲,۰۰۰,۰۰۰",
+                image: "https://image.torob.com/base/images/hn/kl/hnkl72kcsyqqDVNt.jpg",
+                badge: ""
+            },
+            {
+                id: 6,
+                name: "پاور 1200W Platinum",
+                category: "Green",
+                price: "۱۲,۵۰۰,۰۰۰",
+                image: "https://zoobik.ir/content/images/thumbs/0030933_-1200-rog-thor-1200w-platinum-iii.jpeg",
+                badge: ""
+            },
+            {
+                id: 7,
+                name: "کیس گیمینگ Helios",
+                category: "ASUS ROG",
+                price: "۱۸,۰۰۰,۰۰۰",
+                image: "https://alphacomputers.ae/wp-content/uploads/2025/06/Group-479.png",
+                badge: ""
+            },
+            {
+                id: 8,
+                name: "اس‌اس‌دی 990 Pro 2TB",
+                category: "Samsung",
+                price: "۹,۸۰۰,۰۰۰",
+                image: "https://hyperpc.ae/images/catalog/hardware/ssd/samsung/990_pro/samsung-990-pro.jpg",
+                badge: "پیشنهاد روز"
+            }
+        ];
+
+        // Function to render products
+        const renderProducts = () => {
+            const container = document.getElementById('product-container');
+            let html = '';
+
+            products.forEach(product => {
+                html += `
+                <div class="product-card bg-gray-800 rounded-2xl overflow-hidden border border-gray-700 transition duration-300 relative group">
+                    ${product.badge ? `<span class="absolute top-4 right-4 bg-secondary text-white text-xs font-bold px-3 py-1 rounded-full z-10">${product.badge}</span>` : ''}
+                    
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                            <button onclick="addToCart(${product.id})" class="bg-primary hover:bg-blue-600 text-white px-6 py-2 rounded-full font-bold transform translate-y-4 group-hover:translate-y-0 transition duration-300">
+                                افزودن به سبد
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-1">${product.category}</div>
+                        <h3 class="text-xl font-bold mb-3 hover:text-primary transition cursor-pointer">${product.name}</h3>
+                        <div class="flex justify-between items-center mt-4">
+                            <span class="text-gray-200 font-bold text-lg">${product.price} <span class="text-xs text-gray-500">تومان</span></span>
+                            <div class="flex text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                `;
+            });
+            container.innerHTML = html;
+        };
+
+        // Cart Logic (Simple)
+        let cartCount = 0;
+        const addToCart = (id) => {
+            cartCount++;
+            document.getElementById('cart-count').innerText = cartCount;
+            
+            // Animation for button
+            const btn = event.target;
+            const originalText = btn.innerText;
+            btn.innerText = "اضافه شد!";
+            btn.classList.add('bg-green-500');
+            
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.classList.remove('bg-green-500');
+            }, 1500);
+        };
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', renderProducts);
+
+    </script>
+    <script>
+    // غیرفعال کردن کلیک راست (منوی متنی)
+    document.addEventListener('contextmenu', function(e) {
+        e.preventDefault();
+        alert("مشاهده کد منبع از طریق کلیک راست غیرفعال شده است.");
+    });
+
+    // غیرفعال کردن کلیدهای F12 و Ctrl+Shift+I (برای باز کردن Developer Tools)
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && e.key === 'I') || (e.ctrlKey && e.shiftKey && e.key === 'J')) {
+            e.preventDefault();
+            alert("استفاده از کلیدهای میانبر Developer Tools غیرفعال شده است.");
+        }
+    });
+</script>
+</body>
+</html>
